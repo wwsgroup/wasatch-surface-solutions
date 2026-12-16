@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Garage Floor Coatings in Utah County | Wasatch Surface Solutions</title>
-<meta name="claude:search" content="One-page website for Wasatch Surface Solutions, a garage flooring company offering flake epoxy coatings and Swisstrax modular tiles in Utah County. Visitors browse floor options, preview flake color blends, read the process and FAQ, and call for a free estimate from a fixed call bar. Clean contractor-style landing page in slate navy, concrete white and canyon orange.">
-<meta name="description" content="Flake epoxy garage floors and Swisstrax modular tiles in Utah County. Free estimates, Monday–Saturday 8am–6pm. Call 385-375-4896.">
-<meta property="og:title" content="Wasatch Surface Solutions | Garage Floors in Utah County">
-<meta property="og:description" content="Flake epoxy coatings and Swisstrax tiles for Utah County garages. Free estimates. Call 385-375-4896.">
+<title>Garage &amp; Commercial Floor Coatings in Utah &amp; Juab Counties | Wasatch Surface Solutions</title>
+<meta name="claude:search" content="One-page website for Wasatch Surface Solutions, a garage and commercial flooring company offering flake epoxy coatings and Swisstrax modular tiles in Utah and Juab counties. Visitors browse floor options, preview flake color blends, read the process and FAQ, and call for a free estimate from a fixed call bar. Clean contractor-style landing page in black, warm concrete white and gold from the company logo.">
+<meta name="description" content="Flake epoxy and Swisstrax floors for garages and commercial spaces in Utah County and parts of Juab County. Free estimates, Monday–Saturday 8am–6pm. Call 385-375-4896.">
+<meta property="og:title" content="Wasatch Surface Solutions | Garage &amp; Commercial Floors in Utah &amp; Juab Counties">
+<meta property="og:description" content="Flake epoxy coatings and Swisstrax tiles for garages and businesses from Lehi to Nephi. Free estimates. Call 385-375-4896.">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" href="logo-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -65,7 +65,7 @@
   @media (max-width:600px){.brand-mark,.brand-word{height:28px}}
   .brand-name{font-family:var(--display);font-weight:800;font-size:18px;line-height:1.05}
   .brand-name span{display:block;font-weight:500;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-  .nav-links{display:flex;align-items:center;gap:30px;list-style:none}
+  .nav-links{display:flex;align-items:center;gap:22px;list-style:none;white-space:nowrap}
   .nav-links a{text-decoration:none;font-weight:500;font-size:15px;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .25s var(--ease);padding:4px 0}
   @media (hover:hover){.nav-links a:hover{background-size:100% 2px}}
   .nav-call{font-family:var(--display);font-weight:700;text-decoration:none;color:var(--accent)}
@@ -75,7 +75,7 @@
   /* Hero */
   .hero{padding:0;min-height:calc(100svh - 68px - var(--bar));display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
   .hero-copy{display:flex;flex-direction:column;justify-content:center;padding:64px 56px 64px max(32px, calc((100vw - var(--wrap))/2 + 32px))}
-  .hero h1{font-size:clamp(40px,5.2vw,72px);font-weight:800;margin:18px 0 22px;max-width:12ch}
+  .hero h1{font-size:clamp(38px,4.4vw,62px);font-weight:800;margin:18px 0 22px;max-width:12ch}
   .hero p{font-size:19px;color:var(--ink-2);max-width:44ch}
   .hero p.eyebrow{font-size:13px;color:var(--accent)}
   .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
@@ -83,7 +83,7 @@
   .facts li{font-size:15px;color:var(--muted)}
   .facts strong{display:block;font-family:var(--display);font-size:20px;color:var(--ink)}
   .hero-photo{position:relative;overflow:hidden;background:#E9E6E0;min-height:300px}
-  .hero-photo canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+  .hero-photo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;display:block}
   .hero-anim{animation:rise .55s var(--ease) both}
   @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 
@@ -93,7 +93,17 @@
   .option{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
   .option-media{aspect-ratio:16/10;overflow:hidden;background:#2d3640}
   .option-media img,.option-media svg{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+  .ba{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:var(--surface)}
+  .ba-half{position:relative;overflow:hidden;min-width:0}
+  .option-media.ba img{width:100%;height:100%;object-fit:cover;object-position:50% 72%}
+  .ba-tag{position:absolute;left:12px;top:12px;background:rgba(26,26,26,.82);color:#fff;font:700 13px var(--display);letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:4px}
+  .ba-tag.ba-after{background:var(--accent)}
   .option-body{padding:30px 32px 34px}
+  .option-media.grow{flex:1 0 auto;position:relative}
+  .option-media.grow img{position:absolute;inset:0}
+  .card-link{display:inline-block;margin-top:22px;font-weight:600;color:var(--accent);text-underline-offset:4px}
+  .layers{margin-top:26px;border-radius:var(--radius);overflow:hidden}
+  .layers svg{width:100%;height:auto;display:block}
   .option-body p{color:var(--muted);margin-top:10px}
   .option ul{list-style:none;margin-top:20px;display:grid;gap:8px}
   .option li{display:flex;gap:10px;font-size:16px}
@@ -102,6 +112,35 @@
     .option:hover{transform:translateY(-2px);box-shadow:0 14px 30px -18px rgba(26,26,26,.4)}
     .option:hover .option-media img,.option:hover .option-media svg{transform:scale(1.03)}
   }
+
+  /* Swisstrax */
+  .swx{background:var(--ground);border-top:1px solid var(--line)}
+  .swx-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);grid-template-areas:"video intro" "video qa";column-gap:64px;row-gap:36px;align-items:start}
+  .swx-intro{grid-area:intro}.swx-video{grid-area:video;position:sticky;top:96px}.swx-qa{grid-area:qa}
+  .swx-video video{width:100%;max-height:calc(100svh - 200px);aspect-ratio:9/16;object-fit:cover;border-radius:var(--radius);background:#2A2C2F;display:block}
+  .swx-facts{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+  .swx-facts li{font-size:15px;color:var(--muted)}
+  .swx-facts strong{display:block;font-family:var(--display);font-size:19px;color:var(--ink)}
+  .swx-qa h3{margin-bottom:12px}
+  .swx-qa summary{font-size:17px;min-height:56px}
+  @media (max-width:860px){
+    .swx-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "video" "qa"}
+    .swx-video{position:static;max-width:420px}
+    .swx-video video{max-height:70svh}
+  }
+  @media (max-width:600px){.swx-facts{grid-template-columns:1fr}}
+
+  /* Commercial */
+  .commercial{background:var(--surface);border-top:1px solid var(--line)}
+  .commercial-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:64px;align-items:center}
+  .commercial h2{margin-top:6px}
+  .spaces{list-style:none;margin:28px 0 34px;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}
+  .spaces li{display:flex;gap:10px;font-weight:500}
+  .spaces li::before{content:"";flex:none;width:8px;height:8px;margin-top:10px;background:var(--accent)}
+  .commercial-art{border-radius:var(--radius);overflow:hidden;aspect-ratio:10/7}
+  .commercial-art svg{width:100%;height:100%;display:block}
+  @media (max-width:860px){.commercial-grid{grid-template-columns:minmax(0,1fr);gap:40px}}
+  @media (max-width:600px){.spaces{grid-template-columns:1fr}.commercial .btn{width:100%}}
 
   /* Flake picker */
   .flake{background:var(--ink);color:#fff}
@@ -126,11 +165,18 @@
 
   /* Area */
   .area{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .area-big{font-family:var(--display);font-weight:800;font-size:clamp(64px,11vw,168px);line-height:.9;letter-spacing:-.03em;color:var(--ink)}
+  .area-big{font-family:var(--display);font-weight:800;font-size:clamp(48px,9vw,136px);line-height:.9;letter-spacing:-.03em;color:var(--ink)}
   .area-big span{color:var(--accent)}
-  .area-row{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:48px;align-items:start}
-  .cities{list-style:none;columns:3;column-gap:24px}
-  .cities li{padding:9px 0;border-bottom:1px solid var(--line);break-inside:avoid;font-weight:500}
+  .area-row{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:56px;margin-top:48px;align-items:start}
+  .counties{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px;align-items:start}
+  .counties > div:first-child .cities{display:grid;grid-template-columns:1fr 1fr;column-gap:24px;align-items:start}
+  .cities details,.cities details:first-child{border:0}
+  .cities summary{min-height:44px;font-family:var(--text);font-weight:500;font-size:16px}
+  .cities summary::after{width:9px;height:9px}
+  .cities details p{font-size:15px;padding:0 0 14px;color:var(--muted)}
+  .counties h3{font-size:15px;letter-spacing:.04em;margin-bottom:6px;color:var(--accent)}
+  .cities{list-style:none}
+  .cities li{padding:0;border-bottom:1px solid var(--line);break-inside:avoid;font-weight:500}
 
   /* FAQ */
   .faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:64px}
@@ -186,18 +232,20 @@
     .steps{grid-template-columns:1fr 1fr;row-gap:36px}
     .step:nth-child(3){padding-left:0;border-left:0}
     .foot-grid{grid-template-columns:1fr 1fr}
-    .cities{columns:2}
+    .counties{grid-template-columns:1fr 1fr}
     .closing-copy{padding:72px 32px 72px 48px}
   }
-  @media (max-width:860px){
+  @media (max-width:1180px){
     .nav-links{display:none}
     .menu-btn{display:block}
     .menu-open .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
     .menu-open .menu-btn span:nth-child(2){opacity:0}
     .menu-open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  }
+  @media (max-width:860px){
     .hero{grid-template-columns:1fr;min-height:0}
     .hero-copy{padding:44px 24px 48px}
-    .hero-photo{height:300px;order:2}
+    .hero-photo{height:460px;order:2}
     .options,.flake-grid,.area-row,.faq-grid{grid-template-columns:1fr}
     .flake-grid{gap:36px}
     .sec-head{flex-direction:column;align-items:start;gap:0;margin-bottom:36px}
@@ -216,7 +264,7 @@
     .steps{grid-template-columns:1fr}
     .step,.step + .step{padding:26px 0 0;border-left:0}
     .step + .step{border-top:1px solid var(--line)}
-    .cities{columns:2}
+    .counties,.counties > div:first-child .cities{grid-template-columns:1fr}
     .swatches{grid-template-columns:1fr}
     .option-body{padding:24px 22px 28px}
     .foot-grid{grid-template-columns:1fr}
@@ -241,6 +289,8 @@
     <nav aria-label="Main">
       <ul class="nav-links">
         <li><a href="#floors">Floor options</a></li>
+        <li><a href="#swisstrax">Swisstrax</a></li>
+        <li><a href="#commercial">Commercial</a></li>
         <li><a href="#colors">Flake colors</a></li>
         <li><a href="#process">How it works</a></li>
         <li><a href="#area">Service area</a></li>
@@ -254,6 +304,8 @@
 
 <div class="mobile-menu" id="mobile-menu">
   <a href="#floors">Floor options</a>
+  <a href="#swisstrax">Swisstrax</a>
+  <a href="#commercial">Commercial</a>
   <a href="#colors">Flake colors</a>
   <a href="#process">How it works</a>
   <a href="#area">Service area</a>
@@ -264,9 +316,9 @@
 <main>
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy hero-anim">
-      <p class="eyebrow">Utah County garage floors</p>
-      <h1 id="hero-title">Garage floor coatings in Utah County</h1>
-      <p>Flake epoxy coatings and Swisstrax modular tiles for Utah County homes. We come out, measure your garage and give you a free estimate.</p>
+      <p class="eyebrow">Utah &amp; Juab counties</p>
+      <h1 id="hero-title">Garage &amp; commercial floors from Lehi to Nephi</h1>
+      <p>Flake epoxy coatings and Swisstrax modular tiles for garages, shops and commercial spaces in Utah County and Juab County. Free on-site estimates.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="tel:+13853754896">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
@@ -277,11 +329,13 @@
       <ul class="facts">
         <li><strong>Free estimates</strong>On-site, no charge</li>
         <li><strong>Mon–Sat</strong>8am–6pm</li>
-        <li><strong>Utah County</strong>Homes and shops</li>
+        <li><strong>Lehi to Nephi</strong>Utah and Juab counties</li>
       </ul>
     </div>
     <div class="hero-photo">
-      <canvas id="garage-canvas" role="img" aria-label="Illustration of a garage with a flake epoxy floor, looking out the open door toward the Wasatch mountains"></canvas>
+      <video autoplay muted loop playsinline preload="auto" poster="hero-poster.jpg" aria-label="Walkthrough of a finished grey flake epoxy garage floor with coated steps and baseboard">
+        <source src="hero-floor.mp4" type="video/mp4">
+      </video>
     </div>
   </section>
 
@@ -290,56 +344,46 @@
       <div class="sec-head">
         <div>
           <p class="eyebrow">Floor options</p>
-          <h2 id="floors-title">Two garage floor systems</h2>
+          <h2 id="floors-title">Two floor systems</h2>
         </div>
-        <p class="lede">A coating bonded to your concrete, or tiles that sit on top of it. We'll walk your garage with you and help you pick.</p>
+        <p class="lede">A coating bonded to your concrete, or tiles that sit on top of it. We'll walk your garage or building with you and help you pick.</p>
       </div>
       <div class="options">
         <article class="option">
-          <div class="option-media">
-            <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Cross-section of a flake epoxy floor: clear topcoat, color flake, base coat, concrete slab">
-              <rect width="800" height="500" fill="#E9E6E0"/>
-              <g font-family="Archivo, Arial, sans-serif" font-weight="700" font-size="22" fill="#1A1A1A">
-                <path d="M60 330 L620 330 L740 250 L180 250 Z" fill="#B9B4AB"/><path d="M60 330 L620 330 L620 420 L60 420 Z" fill="#A39E95"/><path d="M620 330 L740 250 L740 340 L620 420 Z" fill="#8E897F"/>
-                <path d="M60 300 L620 300 L740 220 L180 220 Z" fill="#7D858D"/><path d="M60 300 L620 300 L620 318 L60 318 Z" fill="#636B73"/><path d="M620 300 L740 220 L740 238 L620 318 Z" fill="#555C63"/>
-                <path d="M60 262 L620 262 L740 182 L180 182 Z" fill="#8A8F94"/><g id="chips"></g>
-                <path d="M60 262 L620 262 L620 280 L60 280 Z" fill="#6E7378"/><path d="M620 262 L740 182 L740 200 L620 280 Z" fill="#5E6266"/>
-                <path d="M60 224 L620 224 L740 144 L180 144 Z" fill="#DCE7EE" opacity=".55"/><path d="M60 224 L620 224 L620 238 L60 238 Z" fill="#C6D3DC" opacity=".8"/>
-                <g stroke="#C9A47E" stroke-width="2"><line x1="300" y1="170" x2="300" y2="70"/><line x1="420" y1="215" x2="420" y2="110"/><line x1="560" y1="272" x2="560" y2="150"/><line x1="360" y1="380" x2="360" y2="470"/></g>
-                <text x="300" y="60" text-anchor="middle">Clear topcoat</text>
-                <text x="420" y="100" text-anchor="middle">Color flake</text>
-                <text x="560" y="140" text-anchor="middle">Base coat</text>
-                <text x="360" y="492" text-anchor="middle" fill="#1A1A1A">Your concrete slab</text>
-              </g>
-            </svg>
+          <div class="option-media ba">
+            <div class="ba-half"><img src="epoxy-before.jpg" alt="Before: stained, bare concrete garage floor and steps" width="720" height="1277" loading="lazy"><span class="ba-tag">Before</span></div>
+            <div class="ba-half"><img src="epoxy-after.jpg" alt="After: the same garage with a grey flake epoxy floor and coated steps" width="720" height="1277" loading="lazy"><span class="ba-tag ba-after">After</span></div>
           </div>
           <div class="option-body">
             <h3>Flake epoxy coating</h3>
-            <p>A seamless coating with broadcast color flakes, bonded straight to your concrete slab.</p>
+            <p>Before and after on one garage: stained bare concrete turned into a seamless grey flake floor, steps included.</p>
             <ul>
               <li>Wipes clean of oil, salt and road grime</li>
               <li>Textured flake finish adds grip underfoot</li>
               <li>Hides small blemishes in older concrete</li>
             </ul>
+            <figure class="layers">
+              <svg viewBox="0 0 800 500" role="img" aria-label="Cross-section of a flake epoxy floor: clear topcoat, color flake, base coat, concrete slab">
+                <rect width="800" height="500" fill="#E9E6E0"/>
+                <g font-family="Archivo, Arial, sans-serif" font-weight="700" font-size="22" fill="#1A1A1A">
+                  <path d="M60 330 L620 330 L740 250 L180 250 Z" fill="#B9B4AB"/><path d="M60 330 L620 330 L620 420 L60 420 Z" fill="#A39E95"/><path d="M620 330 L740 250 L740 340 L620 420 Z" fill="#8E897F"/>
+                  <path d="M60 300 L620 300 L740 220 L180 220 Z" fill="#7D858D"/><path d="M60 300 L620 300 L620 318 L60 318 Z" fill="#636B73"/><path d="M620 300 L740 220 L740 238 L620 318 Z" fill="#555C63"/>
+                  <path d="M60 262 L620 262 L740 182 L180 182 Z" fill="#8A8F94"/><g id="chips"></g>
+                  <path d="M60 262 L620 262 L620 280 L60 280 Z" fill="#6E7378"/><path d="M620 262 L740 182 L740 200 L620 280 Z" fill="#5E6266"/>
+                  <path d="M60 224 L620 224 L740 144 L180 144 Z" fill="#DCE7EE" opacity=".55"/><path d="M60 224 L620 224 L620 238 L60 238 Z" fill="#C6D3DC" opacity=".8"/>
+                  <g stroke="#C9A47E" stroke-width="2"><line x1="300" y1="170" x2="300" y2="70"/><line x1="420" y1="215" x2="420" y2="110"/><line x1="560" y1="272" x2="560" y2="150"/><line x1="360" y1="380" x2="360" y2="470"/></g>
+                  <text x="300" y="60" text-anchor="middle">Clear topcoat</text>
+                  <text x="420" y="100" text-anchor="middle">Color flake</text>
+                  <text x="560" y="140" text-anchor="middle">Base coat</text>
+                  <text x="360" y="492" text-anchor="middle">Your concrete slab</text>
+                </g>
+              </svg>
+            </figure>
           </div>
         </article>
         <article class="option">
-          <div class="option-media" aria-hidden="true">
-            <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
-              <defs>
-                <pattern id="perf" width="20" height="20" patternUnits="userSpaceOnUse">
-                  <rect x="4" y="4" width="12" height="12" rx="1.5" fill="#000" opacity=".4"/>
-                </pattern>
-                <pattern id="seams" width="100" height="100" patternUnits="userSpaceOnUse">
-                  <rect width="100" height="100" fill="none" stroke="#000" stroke-opacity=".55" stroke-width="2"/>
-                </pattern>
-              </defs>
-              <rect width="800" height="500" fill="#3A4047"/>
-              <rect x="300" width="100" height="500" fill="#C9A47E"/>
-              <rect x="400" width="100" height="500" fill="#C9CDD1"/>
-              <rect width="800" height="500" fill="url(#perf)"/>
-              <rect width="800" height="500" fill="url(#seams)"/>
-            </svg>
+          <div class="option-media grow">
+            <img src="swisstrax-tiles.jpg" alt="Swisstrax tiles in blue, white, red, grey and black, with a wood-look vinyl tile" width="900" height="1328" loading="lazy" style="object-position:50% 40%">
           </div>
           <div class="option-body">
             <h3>Swisstrax modular tiles</h3>
@@ -349,8 +393,122 @@
               <li>Open tiles let snowmelt drain underneath</li>
               <li>Tiles can be swapped or taken up later</li>
             </ul>
+            <a class="card-link" href="#swisstrax">Watch a Swisstrax floor and read the FAQ</a>
           </div>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="swisstrax" class="swx" aria-labelledby="swx-title">
+    <div class="wrap swx-grid">
+      <div class="swx-intro">
+        <p class="eyebrow">Swisstrax tiles</p>
+        <h2 id="swx-title">Swisstrax modular garage flooring</h2>
+        <p class="lede">Swisstrax tiles are high-density polypropylene squares that lock together over your existing concrete. Nothing is glued down, and there's no coating to cure. Mix colors for checkerboards, borders or stripes, like the floor in this video.</p>
+        <ul class="swx-facts">
+          <li><strong>No cure time</strong>Tiles click together, nothing to dry</li>
+          <li><strong>Covers cracks</strong>Floats over stained or cracked slabs</li>
+          <li><strong>Drains and breathes</strong>Open tiles let snowmelt run under</li>
+          <li><strong>7 years to lifetime</strong>Swisstrax warranty, by tile line</li>
+        </ul>
+      </div>
+      <div class="swx-video">
+        <video autoplay muted loop playsinline preload="metadata" poster="swisstrax-poster.jpg" aria-label="Walkthrough of a garage with a grey and white checkerboard Swisstrax floor and a solid dark border">
+          <source src="swisstrax-install.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="swx-qa">
+        <h3>Swisstrax questions</h3>
+        <details>
+          <summary>What are Swisstrax tiles made of?</summary>
+          <p>High-density polypropylene. Each tile interlocks with its neighbors on all four sides, so the floor holds together as one piece without adhesive.</p>
+        </details>
+        <details>
+          <summary>Will they work over cracked or stained concrete?</summary>
+          <p>Yes. The tiles sit on top of the slab, so cracks and old stains are covered and need far less prep than a coating. We'll still look at the concrete at your free estimate.</p>
+        </details>
+        <details>
+          <summary>What about snow, salt and road grime?</summary>
+          <p>The vented tiles let melting snow drain underneath and air dry, and they resist road salt. Clean them with a wet mop, a leaf blower or a pressure washer.</p>
+        </details>
+        <details>
+          <summary>Will oil or chemicals hurt them?</summary>
+          <p>They hold up to oil, gas and most shop chemicals. Swisstrax says to keep battery acid and direct heat, like a torch, off the tiles.</p>
+        </details>
+        <details>
+          <summary>Can I drive and park on them?</summary>
+          <p>Yes. Cars roll over them normally. Swisstrax recommends not cranking the steering wheel all the way while the car is sitting still, since that twists the tile connections.</p>
+        </details>
+        <details>
+          <summary>Can I pick my own colors and pattern?</summary>
+          <p>Yes. Mix as many colors as you like for checkerboards, borders, parking stripes or a business logo. We'll lay out the design with you at the estimate.</p>
+        </details>
+        <details>
+          <summary>What warranty comes with Swisstrax?</summary>
+          <p>Swisstrax backs its tiles directly. Depending on the tile line it runs 7 to 20 years, and Ribtrax Pro and Ribtrax Smooth Pro carry a limited lifetime warranty.</p>
+        </details>
+        <details>
+          <summary>Can the tiles come up later?</summary>
+          <p>Yes. Because nothing is glued down, tiles can be swapped, rearranged or taken up if you move.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="commercial" class="commercial" aria-labelledby="commercial-title">
+    <div class="wrap commercial-grid">
+      <div>
+        <p class="eyebrow">Commercial</p>
+        <h2 id="commercial-title">Commercial floor coatings</h2>
+        <p class="lede">The same flake epoxy and Swisstrax systems, sized for businesses. We walk the space, then give you a written bid.</p>
+        <ul class="spaces">
+          <li>Shops and service bays</li>
+          <li>Warehouses and storage</li>
+          <li>Showrooms and retail floors</li>
+          <li>Offices, gyms and break rooms</li>
+        </ul>
+        <a class="btn btn-primary" href="tel:+13853754896">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call 385-375-4896
+        </a>
+      </div>
+      <div class="commercial-art">
+        <svg viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a warehouse with a coated grey floor, marked walkway lanes and storage racks">
+          <defs>
+            <pattern id="cflake" width="14" height="14" patternUnits="userSpaceOnUse">
+              <rect width="14" height="14" fill="#8C9196"/>
+              <rect x="2" y="3" width="3" height="1.6" fill="#E4E6E8"/><rect x="9" y="8" width="2.6" height="1.4" fill="#2E3134"/><rect x="5" y="11" width="2" height="1.2" fill="#C9CDD1"/><rect x="11" y="1" width="2" height="1.2" fill="#5A5F64"/>
+            </pattern>
+          </defs>
+          <rect width="800" height="560" fill="#E9E6E0"/>
+          <polygon points="0,0 800,0 560,170 240,170" fill="#F4F2EE"/>
+          <polygon points="0,0 240,170 240,300 0,470" fill="#D6D1C9"/>
+          <polygon points="800,0 560,170 560,300 800,470" fill="#CBC6BE"/>
+          <rect x="240" y="170" width="320" height="130" fill="#E2DED7"/>
+          <rect x="330" y="200" width="140" height="100" fill="#B9B4AB"/>
+          <g stroke="#B9B4AB" stroke-width="2">
+            <line x1="330" y1="225" x2="470" y2="225"/><line x1="330" y1="250" x2="470" y2="250"/><line x1="330" y1="275" x2="470" y2="275"/>
+          </g>
+          <polygon points="240,300 560,300 800,470 800,560 0,560 0,470" fill="url(#cflake)"/>
+          <polygon points="240,300 560,300 800,470 800,560 0,560 0,470" fill="#fff" opacity=".06"/>
+          <g fill="#C9A47E">
+            <polygon points="360,300 372,300 300,560 262,560"/>
+            <polygon points="428,300 440,300 538,560 500,560"/>
+          </g>
+          <g fill="#1A1A1A">
+            <polygon points="40,120 190,190 190,330 40,420"/>
+            <polygon points="760,120 610,190 610,330 760,420"/>
+          </g>
+          <g stroke="#C9A47E" stroke-width="5">
+            <line x1="40" y1="210" x2="190" y2="235"/><line x1="40" y1="310" x2="190" y2="285"/>
+            <line x1="760" y1="210" x2="610" y2="235"/><line x1="760" y1="310" x2="610" y2="285"/>
+          </g>
+          <g fill="#8A6A4A">
+            <polygon points="60,175 120,190 120,228 60,214"/><polygon points="130,193 180,205 180,236 130,226"/>
+            <polygon points="740,175 680,190 680,228 740,214"/><polygon points="670,193 620,205 620,236 670,226"/>
+          </g>
+        </svg>
       </div>
     </div>
   </section>
@@ -384,7 +542,7 @@
       </div>
       <ol class="steps" style="list-style:none">
         <li class="step"><h3>Call or email</h3><p>Reach us Monday through Saturday, 8am to 6pm, and pick a time that works.</p></li>
-        <li class="step"><h3>Free estimate</h3><p>We measure your garage, check the concrete and give you a written price.</p></li>
+        <li class="step"><h3>Free estimate</h3><p>We measure the space, check the concrete and give you a written price.</p></li>
         <li class="step"><h3>Pick your floor</h3><p>Choose flake epoxy or Swisstrax tiles, then your colors from real samples.</p></li>
         <li class="step"><h3>Installation day</h3><p>We prep the concrete and coat it, or lay out and lock in your tiles.</p></li>
       </ol>
@@ -394,12 +552,13 @@
   <section id="area" class="area" aria-labelledby="area-title">
     <div class="wrap">
       <p class="eyebrow">Service area</p>
-      <h2 id="area-title" class="area-big">Utah County<span>.</span></h2>
+      <h2 id="area-title" class="area-big">Lehi to Nephi<span>.</span></h2>
       <div class="area-row">
-        <p class="lede" style="margin-top:0">We install garage floors in homes and shops across Utah County, from Lehi down to Santaquin. Not sure if you're in range? Call and ask.</p>
-        <ul class="cities">
-          <li>Lehi</li><li>Saratoga Springs</li><li>Eagle Mountain</li><li>American Fork</li><li>Pleasant Grove</li><li>Lindon</li><li>Orem</li><li>Provo</li><li>Springville</li><li>Mapleton</li><li>Spanish Fork</li><li>Salem</li><li>Payson</li><li>Santaquin</li><li>Highland</li>
-        </ul>
+        <p class="lede" style="margin-top:0">We install floors in homes and businesses across Utah County and the northern end of Juab County. Tap a city to read more. Not sure if you're in range? Call and ask.</p>
+        <div class="counties">
+          <div><h3>Utah County</h3><ul class="cities"><li><details><summary>Lehi</summary><p>Lehi sits at the north end of Utah County, and we coat and tile garages, shops and business floors there. We also cover neighboring Highland, American Fork and Saratoga Springs.</p></details></li><li><details><summary>Highland</summary><p>We install flake epoxy and Swisstrax garage floors in Highland homes, plus nearby Lehi, Alpine and American Fork. Estimates are free and done at your home.</p></details></li><li><details><summary>Saratoga Springs</summary><p>On the west side of Utah Lake, Saratoga Springs is in our regular service area for garage and commercial floors. We come out, measure and give you a written price.</p></details></li><li><details><summary>Eagle Mountain</summary><p>We drive out to Eagle Mountain for garage floor coatings and Swisstrax tile installs, along with neighboring Saratoga Springs. Call to set up a free estimate.</p></details></li><li><details><summary>American Fork</summary><p>American Fork garages, shops and storefronts are part of our service area. We cover flake epoxy coatings and Swisstrax tiles, with free on-site estimates.</p></details></li><li><details><summary>Pleasant Grove</summary><p>We put flake epoxy and Swisstrax floors into Pleasant Grove garages and businesses, and work in nearby Lindon and American Fork too.</p></details></li><li><details><summary>Lindon</summary><p>Lindon homes and businesses between Pleasant Grove and Orem are in our area. We coat garage floors, steps and shop floors, and install Swisstrax tiles.</p></details></li><li><details><summary>Orem</summary><p>We install garage and commercial floors across Orem, from home garages to shops and service bays. Free estimates Monday through Saturday.</p></details></li><li><details><summary>Provo</summary><p>Provo, the Utah County seat, is in our core service area. We coat garage floors and commercial spaces and install Swisstrax modular tiles.</p></details></li><li><details><summary>Springville</summary><p>We serve Springville homes and businesses just south of Provo with flake epoxy coatings and Swisstrax tiles. Free on-site estimates.</p></details></li><li><details><summary>Mapleton</summary><p>We coat and tile garages in Mapleton, on the east bench above Springville. We also cover nearby Springville and Spanish Fork.</p></details></li><li><details><summary>Spanish Fork</summary><p>We install flake epoxy and Swisstrax floors in Spanish Fork garages, shops and businesses. Call for a free estimate, Monday through Saturday.</p></details></li><li><details><summary>Salem</summary><p>Salem, southeast of Spanish Fork, is in our service area for garage floor coatings and Swisstrax tiles. We come to you for the estimate.</p></details></li><li><details><summary>Payson</summary><p>We serve Payson homes and businesses in south Utah County with flake epoxy and Swisstrax floors, along with neighboring Salem and Santaquin.</p></details></li><li><details><summary>Santaquin</summary><p>Santaquin is the south end of Utah County, and we cover it for garage and commercial floors. Free on-site estimates.</p></details></li></ul></div>
+          <div><h3>Juab County</h3><ul class="cities"><li><details><summary>Mona</summary><p>We drive south to Mona in Juab County for garage floor coatings and Swisstrax tile installs. Call and we&#x27;ll set up a free on-site estimate.</p></details></li><li><details><summary>Nephi</summary><p>Nephi, the Juab County seat, is in our service area for garage and commercial floors. We coat garage floors and steps and install Swisstrax tiles.</p></details></li></ul></div>
+        </div>
       </div>
     </div>
   </section>
@@ -408,21 +567,25 @@
     <div class="wrap faq-grid">
       <div>
         <p class="eyebrow">Questions</p>
-        <h2 id="faq-title">Garage floor questions</h2>
+        <h2 id="faq-title">Floor coating questions</h2>
         <p class="lede">Don't see yours? Call 385-375-4896 or email us.</p>
       </div>
       <div>
         <details open>
           <summary>Are estimates really free?</summary>
-          <p>Yes. We come to your home, measure the garage, look at the concrete and give you a price at no charge.</p>
+          <p>Yes. We come to your home or business, measure the space, look at the concrete and give you a price at no charge.</p>
+        </details>
+        <details>
+          <summary>Do you do commercial floors?</summary>
+          <p>Yes. We coat shops, warehouses, showrooms, offices and other commercial spaces, and give you a written bid after walking the space.</p>
         </details>
         <details>
           <summary>Flake epoxy or Swisstrax tiles?</summary>
-          <p>Flake epoxy is a coating bonded to the slab, giving a seamless floor. Swisstrax tiles interlock on top of the slab and can be lifted later. We'll show you both at your estimate.</p>
+          <p>Flake epoxy is a coating bonded to the slab, giving a seamless floor. Swisstrax tiles interlock on top of the slab and can be lifted later (more in the Swisstrax section above). We'll show you both at your estimate.</p>
         </details>
         <details>
           <summary>Which cities do you serve?</summary>
-          <p>All of Utah County, including Lehi, Orem, Provo, Spanish Fork, Payson and the towns in between.</p>
+          <p>All of Utah County, plus Mona and Nephi in Juab County. Outside those? Call and ask.</p>
         </details>
         <details>
           <summary>When can I reach you?</summary>
@@ -444,8 +607,8 @@
     </div>
     <div class="closing-copy">
       <p class="eyebrow" style="color:#fff;opacity:.85">Free estimates</p>
-      <h2 id="closing-title">Get a price on your garage floor</h2>
-      <p>Call and we'll set up a free on-site estimate anywhere in Utah County, Monday through Saturday.</p>
+      <h2 id="closing-title">Get a price on your floor</h2>
+      <p>Call and we'll set up a free on-site estimate anywhere in Utah or Juab county, Monday through Saturday.</p>
       <a class="btn btn-primary" href="tel:+13853754896">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
         Call 385-375-4896
@@ -460,7 +623,7 @@
     <div class="foot-grid">
       <div>
         <img class="foot-logo" src="logo-light.png" alt="Wasatch Surface Solutions" width="640" height="406">
-        <p style="margin-top:12px;max-width:32ch">Flake epoxy and Swisstrax garage floors for Utah County homes.</p>
+        <p style="margin-top:12px;max-width:32ch">Flake epoxy and Swisstrax floors for garages and businesses from Lehi to Nephi.</p>
       </div>
       <div>
         <h3>Contact</h3>
@@ -474,13 +637,14 @@
       </div>
       <div>
         <h3>Service area</h3>
-        <p>Utah County, Utah</p>
+        <p>Utah County</p>
+        <p>Juab County (Mona, Nephi)</p>
         <p>Free on-site estimates</p>
       </div>
     </div>
     <div class="credits">
       <span>© <span id="yr">2026</span> Wasatch Surface Solutions</span>
-      <span>Flake epoxy and Swisstrax garage floors · Utah County</span>
+      <span>Garage and commercial floors · Utah &amp; Juab counties</span>
     </div>
   </div>
 </footer>
@@ -488,8 +652,8 @@
 <div class="callbar" role="region" aria-label="Call Wasatch Surface Solutions">
   <div class="wrap">
     <div class="callbar-info">
-      <strong>Free garage floor estimates</strong>
-      <span>Mon–Sat, 8am–6pm · Utah County</span>
+      <strong>Free floor estimates</strong>
+      <span>Mon–Sat, 8am–6pm · Utah &amp; Juab counties</span>
     </div>
     <div class="callbar-actions">
       <a class="btn btn-ghost" href="mailto:Wasatchsurfacesolutions@gmail.com" aria-label="Email Wasatch Surface Solutions">
@@ -516,53 +680,17 @@
   btn.addEventListener('click',function(){setMenu(!menu.classList.contains('open'))});
   menu.addEventListener('click',function(e){if(e.target.tagName==='A')setMenu(false)});
 
+  // Swisstrax video: no autoplay for reduced-motion users
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.querySelectorAll('video[autoplay]').forEach(function(v){v.removeAttribute('autoplay');v.pause();v.controls=true;});
+  }
   // Chips in the layer diagram
-  var chipG=document.getElementById('chips'), cr=rng0(42), cc=['#2B2E31','#D9DBDD','#4C5156','#F4F4F2'], out='';
+  var chipG=document.getElementById('chips')||document.createElementNS('http://www.w3.org/2000/svg','g'), cr=rng0(42), cc=['#2B2E31','#D9DBDD','#4C5156','#F4F4F2'], out='';
   for(var c=0;c<170;c++){var v=cr(),u=cr(),y=182+v*80,x=180-120*v+u*560;out+='<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+(4+cr()*6).toFixed(1)+'" height="'+(2+cr()*3).toFixed(1)+'" fill="'+cc[Math.floor(cr()*4)]+'"/>';}
   chipG.innerHTML=out;
   function rng0(seed){return function(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}}
 
-  // Hero illustration: garage interior, flake floor, Wasatch view
-  var gc=document.getElementById('garage-canvas'), g=gc.getContext('2d');
-  function drawGarage(){
-    var dpr=Math.min(window.devicePixelRatio||1,2), W=gc.clientWidth, H=gc.clientHeight;
-    if(!W||!H)return;
-    gc.width=W*dpr; gc.height=H*dpr; g.setTransform(dpr,0,0,dpr,0,0);
-    var bx1=W*.2,bx2=W*.8,by1=H*.1,by2=H*.56,r=rng0(98765);
-    function poly(pts,fill){g.fillStyle=fill;g.beginPath();pts.forEach(function(p,i){g[i?'lineTo':'moveTo'](p[0],p[1])});g.closePath();g.fill()}
-    var slope=(H-by2)/(bx1+W*.25), ly=by2+bx1*slope;
-    poly([[0,0],[W,0],[bx2,by1],[bx1,by1]],'#F4F2EE');
-    poly([[0,0],[bx1,by1],[bx1,by2],[0,ly]],'#DAD6CF');
-    poly([[W,0],[bx2,by1],[bx2,by2],[W,ly]],'#CEC9C1');
-    poly([[bx1,by1],[bx2,by1],[bx2,by2],[bx1,by2]],'#E9E6E0');
-    // door opening and view
-    var dx1=W*.27,dx2=W*.73,dy1=H*.17,dw=dx2-dx1,dh=by2-dy1;
-    g.save(); g.beginPath(); g.rect(dx1,dy1,dw,dh); g.clip();
-    g.fillStyle='#C9DCE7'; g.fillRect(dx1,dy1,dw,dh);
-    poly([[dx1,dy1+dh*.72],[dx1+dw*.14,dy1+dh*.5],[dx1+dw*.26,dy1+dh*.6],[dx1+dw*.44,dy1+dh*.3],[dx1+dw*.58,dy1+dh*.46],[dx1+dw*.74,dy1+dh*.24],[dx1+dw*.9,dy1+dh*.44],[dx2,dy1+dh*.38],[dx2,by2],[dx1,by2]],'#3D4248');
-    poly([[dx1+dw*.44,dy1+dh*.3],[dx1+dw*.49,dy1+dh*.37],[dx1+dw*.46,dy1+dh*.36],[dx1+dw*.43,dy1+dh*.4],[dx1+dw*.4,dy1+dh*.35]],'#F4F2EE');
-    poly([[dx1+dw*.74,dy1+dh*.24],[dx1+dw*.79,dy1+dh*.31],[dx1+dw*.76,dy1+dh*.3],[dx1+dw*.73,dy1+dh*.34],[dx1+dw*.7,dy1+dh*.29]],'#F4F2EE');
-    poly([[dx1,dy1+dh*.84],[dx1+dw*.3,dy1+dh*.7],[dx1+dw*.6,dy1+dh*.8],[dx1+dw*.85,dy1+dh*.68],[dx2,dy1+dh*.75],[dx2,by2],[dx1,by2]],'#C9A47E');
-    g.fillStyle='#8F9AA3'; g.fillRect(dx1,by2-dh*.06,dw,dh*.06);
-    g.restore();
-    // raised door panel + frame
-    g.fillStyle='#FFFFFF'; g.fillRect(dx1-6,dy1-10,dw+12,12);
-    g.fillStyle='#BDB7AE'; g.fillRect(dx1-10,dy1,8,dh); g.fillRect(dx2+2,dy1,8,dh);
-    // floor
-    var fl=[[bx1,by2],[bx2,by2],[W*1.25,H],[-W*.25,H]];
-    g.save(); g.beginPath(); fl.forEach(function(p,i){g[i?'lineTo':'moveTo'](p[0],p[1])}); g.closePath(); g.clip();
-    g.fillStyle='#8A8F94'; g.fillRect(0,by2,W,H-by2);
-    var chips=['#2B2E31','#D9DBDD','#6E7378','#F4F4F2','#4C5156'], n=Math.round(W*H/55);
-    for(var i=0;i<n;i++){
-      var v=Math.pow(r(),.75), u=r(), y=by2+v*(H-by2), xl=bx1+(-W*.25-bx1)*v, xr=bx2+(W*1.25-bx2)*v, x=xl+u*(xr-xl), sz=(1+r()*2.6)*(.35+v*1.6);
-      g.fillStyle=chips[Math.floor(r()*5)]; g.fillRect(x,y,sz*1.4,sz*.7);
-    }
-    // reflection of the door on the gloss
-    g.globalAlpha=.16; poly([[dx1,by2],[dx2,by2],[dx2+W*.22,H],[dx1-W*.22,H]],'#FFFFFF'); g.globalAlpha=1;
-    g.restore();
-    g.fillStyle='#BDB7AE'; g.fillRect(bx1,by2-3,bx2-bx1,3);
-  }
-  var gro=new ResizeObserver(drawGarage); gro.observe(gc);
+
 
   // Flake preview
   var blends={
