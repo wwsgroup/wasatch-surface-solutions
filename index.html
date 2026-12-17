@@ -166,6 +166,26 @@
   @media (max-width:860px){.commercial-grid{grid-template-columns:minmax(0,1fr);gap:40px}}
   @media (max-width:600px){.spaces{grid-template-columns:1fr}.commercial .btn{width:100%}}
 
+  /* Applications */
+  .apps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+  .apps li{background:var(--ground);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:var(--radius);padding:22px 22px 24px;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+  .apps h3{font-size:18px;line-height:1.2}
+  .apps p{color:var(--muted);font-size:15px;margin-top:8px}
+  .apps-cta{margin-top:36px}
+  @media (hover:hover){.apps li:hover{transform:translateY(-2px);box-shadow:0 14px 30px -20px rgba(26,26,26,.4)}}
+  @media (max-width:1024px){.apps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:600px){.apps{grid-template-columns:minmax(0,1fr)}.apps-cta{width:100%}}
+
+  /* Hangars */
+  .hangar{margin-top:72px;padding-top:48px;background:linear-gradient(var(--line),var(--line)) no-repeat top center/calc(100% - 64px) 1px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:56px;align-items:start}
+  .hangar-head h3{font-size:clamp(24px,2.4vw,32px);margin-top:6px}
+  .hangar-head > p:last-child{color:var(--muted);margin-top:12px;max-width:44ch}
+  .hangar-facts{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:22px 32px}
+  .hangar-facts li{font-size:15px;color:var(--muted);padding-left:16px;border-left:3px solid var(--gold)}
+  .hangar-facts strong{display:block;font-family:var(--display);font-size:19px;color:var(--ink)}
+  @media (max-width:860px){.hangar{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:56px}}
+  @media (max-width:600px){.hangar-facts{grid-template-columns:1fr}}
+
   /* Flake picker */
   .flake{background:var(--ink);color:#fff}
   .flake .lede{color:#CFC8BE}
@@ -313,9 +333,9 @@
     <nav aria-label="Main">
       <ul class="nav-links">
         <li><a href="#swisstrax">Swisstrax</a></li>
+        <li><a href="#commercial">Commercial</a></li>
         <li><a href="#epoxy">Flake epoxy</a></li>
         <li><a href="#colors">Flake colors</a></li>
-        <li><a href="#commercial">Commercial</a></li>
         <li><a href="#process">How it works</a></li>
         <li><a href="#area">Service area</a></li>
         <li><a href="#faq">Questions</a></li>
@@ -328,9 +348,9 @@
 
 <div class="mobile-menu" id="mobile-menu">
   <a href="#swisstrax">Swisstrax</a>
+  <a href="#commercial">Commercial</a>
   <a href="#epoxy">Flake epoxy</a>
   <a href="#colors">Flake colors</a>
-  <a href="#commercial">Commercial</a>
   <a href="#process">How it works</a>
   <a href="#area">Service area</a>
   <a href="#faq">Questions</a>
@@ -417,6 +437,45 @@
     </div>
   </section>
 
+  <section id="commercial" class="commercial" aria-labelledby="commercial-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Commercial</p>
+          <h2 id="commercial-title">Swisstrax for businesses</h2>
+        </div>
+        <p class="lede">Swisstrax goes down with little downtime, so your doors stay open. We walk the space, then give you a written bid. Flake epoxy is available for commercial floors too.</p>
+      </div>
+      <ul class="apps">
+          <li><h3>Dealerships and showrooms</h3><p>Display pads and full showroom floors that make vehicles stand out to buyers.</p></li>
+          <li><h3>Service bays and fleet garages</h3><p>Installs fast with little downtime, and resists oil, solvents and hydraulic fluid.</p></li>
+          <li><h3>Detail shops</h3><p>Vented tiles let wash water drain away. Logo tiles can put your brand on the floor.</p></li>
+          <li><h3>Gyms and studios</h3><p>Swisstrax's commercial gym tiles, with branded logo tiles for your space.</p></li>
+          <li><h3>Factories and warehouses</h3><p>Chemical-resistant tiles that go over cracked or uneven concrete.</p></li>
+          <li><h3>Events and trade shows</h3><p>Temporary floors for car shows, tents and booths, even laid over grass.</p></li>
+          <li><h3>Patios, pool decks and hot tubs</h3><p>Ribtrax tiles are Swisstrax's pick for outdoor use through Utah's temperature swings.</p></li>
+          <li><h3>Offices and basements</h3><p>Wood-look Vinyltrax tiles with channels underneath to hide wiring.</p></li>
+      </ul>
+      <a class="btn btn-primary apps-cta" href="tel:+13853754896">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        Call 385-375-4896
+      </a>
+    </div>
+    <div class="wrap hangar" id="hangars">
+      <div class="hangar-head">
+        <p class="eyebrow">Aircraft hangars</p>
+        <h3>Swisstrax hangar floors</h3>
+        <p>Swisstrax makes tiles built for hangars. They go down over your slab or old epoxy, and the plane rolls back in the same day.</p>
+      </div>
+      <ul class="hangar-facts">
+        <li><strong>75,000 lb rollover</strong>Ribtrax tiles' rated rolling load, per Swisstrax</li>
+        <li><strong>No downtime</strong>No coating to cure, so no lost flying days</li>
+        <li><strong>Skydrol resistant</strong>Ribtrax Pro tiles stand up to hydraulic fluid</li>
+        <li><strong>Leasing? Take it along</strong>Tiles aren't glued, so they move with you</li>
+      </ul>
+    </div>
+  </section>
+
   <section id="epoxy" class="epoxy" aria-labelledby="epoxy-title">
     <div class="wrap">
       <div class="sec-head">
@@ -485,62 +544,6 @@
     </div>
   </section>
 
-  <section id="commercial" class="commercial" aria-labelledby="commercial-title">
-    <div class="wrap commercial-grid">
-      <div>
-        <p class="eyebrow">Commercial</p>
-        <h2 id="commercial-title">Commercial flooring</h2>
-        <p class="lede">Swisstrax tiles and flake epoxy, sized for businesses. We walk the space, then give you a written bid.</p>
-        <ul class="spaces">
-          <li>Shops and service bays</li>
-          <li>Warehouses and storage</li>
-          <li>Showrooms and retail floors</li>
-          <li>Offices, gyms and break rooms</li>
-        </ul>
-        <a class="btn btn-primary" href="tel:+13853754896">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-          Call 385-375-4896
-        </a>
-      </div>
-      <div class="commercial-art">
-        <svg viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a warehouse with a coated grey floor, marked walkway lanes and storage racks">
-          <defs>
-            <pattern id="cflake" width="14" height="14" patternUnits="userSpaceOnUse">
-              <rect width="14" height="14" fill="#8C9196"/>
-              <rect x="2" y="3" width="3" height="1.6" fill="#E4E6E8"/><rect x="9" y="8" width="2.6" height="1.4" fill="#2E3134"/><rect x="5" y="11" width="2" height="1.2" fill="#C9CDD1"/><rect x="11" y="1" width="2" height="1.2" fill="#5A5F64"/>
-            </pattern>
-          </defs>
-          <rect width="800" height="560" fill="#E9E6E0"/>
-          <polygon points="0,0 800,0 560,170 240,170" fill="#F4F2EE"/>
-          <polygon points="0,0 240,170 240,300 0,470" fill="#D6D1C9"/>
-          <polygon points="800,0 560,170 560,300 800,470" fill="#CBC6BE"/>
-          <rect x="240" y="170" width="320" height="130" fill="#E2DED7"/>
-          <rect x="330" y="200" width="140" height="100" fill="#B9B4AB"/>
-          <g stroke="#B9B4AB" stroke-width="2">
-            <line x1="330" y1="225" x2="470" y2="225"/><line x1="330" y1="250" x2="470" y2="250"/><line x1="330" y1="275" x2="470" y2="275"/>
-          </g>
-          <polygon points="240,300 560,300 800,470 800,560 0,560 0,470" fill="url(#cflake)"/>
-          <polygon points="240,300 560,300 800,470 800,560 0,560 0,470" fill="#fff" opacity=".06"/>
-          <g fill="#C9A47E">
-            <polygon points="360,300 372,300 300,560 262,560"/>
-            <polygon points="428,300 440,300 538,560 500,560"/>
-          </g>
-          <g fill="#1A1A1A">
-            <polygon points="40,120 190,190 190,330 40,420"/>
-            <polygon points="760,120 610,190 610,330 760,420"/>
-          </g>
-          <g stroke="#C9A47E" stroke-width="5">
-            <line x1="40" y1="210" x2="190" y2="235"/><line x1="40" y1="310" x2="190" y2="285"/>
-            <line x1="760" y1="210" x2="610" y2="235"/><line x1="760" y1="310" x2="610" y2="285"/>
-          </g>
-          <g fill="#8A6A4A">
-            <polygon points="60,175 120,190 120,228 60,214"/><polygon points="130,193 180,205 180,236 130,226"/>
-            <polygon points="740,175 680,190 680,228 740,214"/><polygon points="670,193 620,205 620,236 670,226"/>
-          </g>
-        </svg>
-      </div>
-    </div>
-  </section>
 
   <section id="process" aria-labelledby="process-title">
     <div class="wrap">
@@ -589,6 +592,10 @@
         <details>
           <summary>Do you do commercial floors?</summary>
           <p>Yes. We coat shops, warehouses, showrooms, offices and other commercial spaces, and give you a written bid after walking the space.</p>
+        </details>
+        <details>
+          <summary>Do you do airplane hangars?</summary>
+          <p>Yes. We install Swisstrax hangar tiles and flake epoxy in private and leased hangars. We'll look at the slab and your aircraft's weight at the estimate and recommend the right tile.</p>
         </details>
         <details>
           <summary>Swisstrax tiles or flake epoxy?</summary>
