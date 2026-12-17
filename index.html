@@ -11,11 +11,11 @@
 <meta charset="utf-8">
 <meta name="google-site-verification" content="Skx9j22lVuSZ5o48_WQ_kJzOZ48qyUFsv1sS6gAV34Y" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Garage &amp; Commercial Floor Coatings in Utah &amp; Juab Counties | Wasatch Surface Solutions</title>
-<meta name="claude:search" content="One-page website for Wasatch Surface Solutions, a garage and commercial flooring company offering flake epoxy coatings and Swisstrax modular tiles in Utah and Juab counties. Visitors browse floor options, preview flake color blends, read the process and FAQ, and call for a free estimate from a fixed call bar. Clean contractor-style landing page in black, warm concrete white and gold from the company logo.">
-<meta name="description" content="Flake epoxy and Swisstrax floors for garages and commercial spaces in Utah County and parts of Juab County. Free estimates, Monday–Saturday 8am–6pm. Call 385-375-4896.">
-<meta property="og:title" content="Wasatch Surface Solutions | Garage &amp; Commercial Floors in Utah &amp; Juab Counties">
-<meta property="og:description" content="Flake epoxy coatings and Swisstrax tiles for garages and businesses from Lehi to Nephi. Free estimates. Call 385-375-4896.">
+<title>Swisstrax Garage Floors &amp; Epoxy Coatings in Utah County | Wasatch Surface Solutions</title>
+<meta name="claude:search" content="One-page website for Wasatch Surface Solutions, a Utah County flooring company that leads with Swisstrax interlocking garage tiles and also installs flake epoxy coatings. Visitors watch a Swisstrax floor, read a Swisstrax FAQ, see an epoxy before and after, tap their city for service details and call for a free estimate. Contractor-style landing page in black, warm concrete white and gold.">
+<meta name="description" content="Swisstrax interlocking garage floor tiles and flake epoxy coatings for garages and commercial spaces in Utah County and parts of Juab County. Free estimates, Mon–Sat. Call 385-375-4896.">
+<meta property="og:title" content="Wasatch Surface Solutions | Swisstrax Garage Floors in Utah County">
+<meta property="og:description" content="Swisstrax tiles and flake epoxy for garages and businesses from Lehi to Nephi. Free estimates. Call 385-375-4896.">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" href="logo-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -125,6 +125,7 @@
   .swx{background:var(--ground);border-top:1px solid var(--line)}
   .swx-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);grid-template-areas:"video intro" "video qa";column-gap:64px;row-gap:36px;align-items:start}
   .swx-intro{grid-area:intro}.swx-video{grid-area:video;position:sticky;top:96px}.swx-qa{grid-area:qa}
+  .swx-video img{width:100%;aspect-ratio:2/3;max-height:calc(100svh - 200px);object-fit:cover;object-position:50% 40%;border-radius:var(--radius);display:block}
   .swx-video video{width:100%;max-height:calc(100svh - 200px);aspect-ratio:9/16;object-fit:cover;border-radius:var(--radius);background:#2A2C2F;display:block}
   .swx-facts{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
   .swx-facts li{font-size:15px;color:var(--muted)}
@@ -137,6 +138,17 @@
     .swx-video video{max-height:70svh}
   }
   @media (max-width:600px){.swx-facts{grid-template-columns:1fr}}
+
+  /* Epoxy */
+  .epoxy{background:var(--surface);border-top:1px solid var(--line)}
+  .epoxy-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:start}
+  .epoxy-ba{aspect-ratio:4/3;border-radius:var(--radius);overflow:hidden}
+  .epoxy-body{padding:0}
+  .epoxy-body > p{color:var(--muted)}
+  .epoxy-body ul{list-style:none;margin-top:20px;display:grid;gap:8px}
+  .epoxy-body li{display:flex;gap:10px;font-size:16px}
+  .epoxy-body li::before{content:"";flex:none;width:8px;height:8px;margin-top:10px;background:var(--accent)}
+  @media (max-width:860px){.epoxy-grid{grid-template-columns:minmax(0,1fr);gap:32px}}
 
   /* Commercial */
   .commercial{background:var(--surface);border-top:1px solid var(--line)}
@@ -296,10 +308,10 @@
     </a>
     <nav aria-label="Main">
       <ul class="nav-links">
-        <li><a href="#floors">Floor options</a></li>
         <li><a href="#swisstrax">Swisstrax</a></li>
-        <li><a href="#commercial">Commercial</a></li>
+        <li><a href="#epoxy">Flake epoxy</a></li>
         <li><a href="#colors">Flake colors</a></li>
+        <li><a href="#commercial">Commercial</a></li>
         <li><a href="#process">How it works</a></li>
         <li><a href="#area">Service area</a></li>
         <li><a href="#faq">Questions</a></li>
@@ -311,10 +323,10 @@
 </header>
 
 <div class="mobile-menu" id="mobile-menu">
-  <a href="#floors">Floor options</a>
   <a href="#swisstrax">Swisstrax</a>
-  <a href="#commercial">Commercial</a>
+  <a href="#epoxy">Flake epoxy</a>
   <a href="#colors">Flake colors</a>
+  <a href="#commercial">Commercial</a>
   <a href="#process">How it works</a>
   <a href="#area">Service area</a>
   <a href="#faq">Questions</a>
@@ -324,15 +336,15 @@
 <main>
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy hero-anim">
-      <p class="eyebrow">Utah &amp; Juab counties</p>
-      <h1 id="hero-title">Garage &amp; commercial floors from Lehi to Nephi</h1>
-      <p>Flake epoxy coatings and Swisstrax modular tiles for garages, shops and commercial spaces in Utah County and Juab County. Free on-site estimates.</p>
+      <p class="eyebrow">Swisstrax tiles · Utah &amp; Juab counties</p>
+      <h1 id="hero-title">Swisstrax garage floors from Lehi to Nephi</h1>
+      <p>Interlocking Swisstrax tiles that click together over your concrete, plus flake epoxy coatings, for garages and commercial spaces in Utah and Juab counties. Free on-site estimates.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="tel:+13853754896">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
           Call 385-375-4896
         </a>
-        <a class="btn btn-secondary" href="#floors">See floor options</a>
+        <a class="btn btn-secondary" href="#swisstrax">See Swisstrax floors</a>
       </div>
       <ul class="facts">
         <li><strong>Free estimates</strong>On-site, no charge</li>
@@ -341,70 +353,9 @@
       </ul>
     </div>
     <div class="hero-photo">
-      <video autoplay muted loop playsinline preload="auto" poster="hero-poster.jpg" aria-label="Walkthrough of a finished grey flake epoxy garage floor with coated steps and baseboard">
-        <source src="hero-floor.mp4" type="video/mp4">
+      <video autoplay muted loop playsinline preload="auto" poster="swisstrax-poster.jpg" aria-label="Walkthrough of a garage with a grey and white checkerboard Swisstrax floor and a solid dark border">
+        <source src="swisstrax-install.mp4" type="video/mp4">
       </video>
-    </div>
-  </section>
-
-  <section id="floors" aria-labelledby="floors-title">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <p class="eyebrow">Floor options</p>
-          <h2 id="floors-title">Two floor systems</h2>
-        </div>
-        <p class="lede">A coating bonded to your concrete, or tiles that sit on top of it. We'll walk your garage or building with you and help you pick.</p>
-      </div>
-      <div class="options">
-        <article class="option">
-          <div class="option-media ba">
-            <div class="ba-half"><img src="epoxy-before.jpg" alt="Before: stained, bare concrete garage floor and steps" width="720" height="1277" loading="lazy"><span class="ba-tag">Before</span></div>
-            <div class="ba-half"><img src="epoxy-after.jpg" alt="After: the same garage with a grey flake epoxy floor and coated steps" width="720" height="1277" loading="lazy"><span class="ba-tag ba-after">After</span></div>
-          </div>
-          <div class="option-body">
-            <h3>Flake epoxy coating</h3>
-            <p>Before and after on one garage: stained bare concrete turned into a seamless grey flake floor, steps included.</p>
-            <ul>
-              <li>Wipes clean of oil, salt and road grime</li>
-              <li>Textured flake finish adds grip underfoot</li>
-              <li>Hides small blemishes in older concrete</li>
-            </ul>
-            <figure class="layers">
-              <svg viewBox="0 0 800 500" role="img" aria-label="Cross-section of a flake epoxy floor: clear topcoat, color flake, base coat, concrete slab">
-                <rect width="800" height="500" fill="#E9E6E0"/>
-                <g font-family="Archivo, Arial, sans-serif" font-weight="700" font-size="22" fill="#1A1A1A">
-                  <path d="M60 330 L620 330 L740 250 L180 250 Z" fill="#B9B4AB"/><path d="M60 330 L620 330 L620 420 L60 420 Z" fill="#A39E95"/><path d="M620 330 L740 250 L740 340 L620 420 Z" fill="#8E897F"/>
-                  <path d="M60 300 L620 300 L740 220 L180 220 Z" fill="#7D858D"/><path d="M60 300 L620 300 L620 318 L60 318 Z" fill="#636B73"/><path d="M620 300 L740 220 L740 238 L620 318 Z" fill="#555C63"/>
-                  <path d="M60 262 L620 262 L740 182 L180 182 Z" fill="#8A8F94"/><g id="chips"></g>
-                  <path d="M60 262 L620 262 L620 280 L60 280 Z" fill="#6E7378"/><path d="M620 262 L740 182 L740 200 L620 280 Z" fill="#5E6266"/>
-                  <path d="M60 224 L620 224 L740 144 L180 144 Z" fill="#DCE7EE" opacity=".55"/><path d="M60 224 L620 224 L620 238 L60 238 Z" fill="#C6D3DC" opacity=".8"/>
-                  <g stroke="#C9A47E" stroke-width="2"><line x1="300" y1="170" x2="300" y2="70"/><line x1="420" y1="215" x2="420" y2="110"/><line x1="560" y1="272" x2="560" y2="150"/><line x1="360" y1="380" x2="360" y2="470"/></g>
-                  <text x="300" y="60" text-anchor="middle">Clear topcoat</text>
-                  <text x="420" y="100" text-anchor="middle">Color flake</text>
-                  <text x="560" y="140" text-anchor="middle">Base coat</text>
-                  <text x="360" y="492" text-anchor="middle">Your concrete slab</text>
-                </g>
-              </svg>
-            </figure>
-          </div>
-        </article>
-        <article class="option">
-          <div class="option-media grow">
-            <img src="swisstrax-tiles.jpg" alt="Swisstrax tiles in blue, white, red, grey and black, with a wood-look vinyl tile" width="900" height="1328" loading="lazy" style="object-position:50% 40%">
-          </div>
-          <div class="option-body">
-            <h3>Swisstrax modular tiles</h3>
-            <p>Interlocking floor tiles that snap together over your existing slab, with no coating cure time.</p>
-            <ul>
-              <li>Custom color layouts, borders and stripes</li>
-              <li>Open tiles let snowmelt drain underneath</li>
-              <li>Tiles can be swapped or taken up later</li>
-            </ul>
-            <a class="card-link" href="#swisstrax">Watch a Swisstrax floor and read the FAQ</a>
-          </div>
-        </article>
-      </div>
     </div>
   </section>
 
@@ -413,7 +364,7 @@
       <div class="swx-intro">
         <p class="eyebrow">Swisstrax tiles</p>
         <h2 id="swx-title">Swisstrax modular garage flooring</h2>
-        <p class="lede">Swisstrax tiles are high-density polypropylene squares that lock together over your existing concrete. Nothing is glued down, and there's no coating to cure. Mix colors for checkerboards, borders or stripes, like the floor in this video.</p>
+        <p class="lede">Swisstrax tiles are high-density polypropylene squares that lock together over your existing concrete. Nothing is glued down, and there's no coating to cure. Mix colors for checkerboards, borders or stripes, like the floor in the video at the top of this page.</p>
         <ul class="swx-facts">
           <li><strong>No cure time</strong>Tiles click together, nothing to dry</li>
           <li><strong>Covers cracks</strong>Floats over stained or cracked slabs</li>
@@ -422,9 +373,7 @@
         </ul>
       </div>
       <div class="swx-video">
-        <video autoplay muted loop playsinline preload="metadata" poster="swisstrax-poster.jpg" aria-label="Walkthrough of a garage with a grey and white checkerboard Swisstrax floor and a solid dark border">
-          <source src="swisstrax-install.mp4" type="video/mp4">
-        </video>
+        <img src="swisstrax-tiles.jpg" alt="Swisstrax tiles in blue, white, red, grey and black, with a wood-look vinyl tile" width="900" height="1328" loading="lazy">
       </div>
       <div class="swx-qa">
         <h3>Swisstrax questions</h3>
@@ -464,12 +413,73 @@
     </div>
   </section>
 
+  <section id="epoxy" class="epoxy" aria-labelledby="epoxy-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Flake epoxy</p>
+          <h2 id="epoxy-title">Flake epoxy garage coatings</h2>
+        </div>
+        <p class="lede">Want a seamless floor bonded right to the slab instead of tiles? We install flake epoxy too, steps and baseboards included.</p>
+      </div>
+      <div class="epoxy-grid">
+          <div class="option-media ba epoxy-ba">
+            <div class="ba-half"><img src="epoxy-before.jpg" alt="Before: stained, bare concrete garage floor and steps" width="720" height="1277" loading="lazy"><span class="ba-tag">Before</span></div>
+            <div class="ba-half"><img src="epoxy-after.jpg" alt="After: the same garage with a grey flake epoxy floor and coated steps" width="720" height="1277" loading="lazy"><span class="ba-tag ba-after">After</span></div>
+          </div>
+          <div class="option-body epoxy-body">
+                        <p>Before and after on one garage: stained bare concrete turned into a seamless grey flake floor, steps included.</p>
+            <ul>
+              <li>Wipes clean of oil, salt and road grime</li>
+              <li>Textured flake finish adds grip underfoot</li>
+              <li>Hides small blemishes in older concrete</li>
+            </ul>
+            <figure class="layers">
+              <svg viewBox="0 0 800 500" role="img" aria-label="Cross-section of a flake epoxy floor: clear topcoat, color flake, base coat, concrete slab">
+                <rect width="800" height="500" fill="#E9E6E0"/>
+                <g font-family="Archivo, Arial, sans-serif" font-weight="700" font-size="22" fill="#1A1A1A">
+                  <path d="M60 330 L620 330 L740 250 L180 250 Z" fill="#B9B4AB"/><path d="M60 330 L620 330 L620 420 L60 420 Z" fill="#A39E95"/><path d="M620 330 L740 250 L740 340 L620 420 Z" fill="#8E897F"/>
+                  <path d="M60 300 L620 300 L740 220 L180 220 Z" fill="#7D858D"/><path d="M60 300 L620 300 L620 318 L60 318 Z" fill="#636B73"/><path d="M620 300 L740 220 L740 238 L620 318 Z" fill="#555C63"/>
+                  <path d="M60 262 L620 262 L740 182 L180 182 Z" fill="#8A8F94"/><g id="chips"></g>
+                  <path d="M60 262 L620 262 L620 280 L60 280 Z" fill="#6E7378"/><path d="M620 262 L740 182 L740 200 L620 280 Z" fill="#5E6266"/>
+                  <path d="M60 224 L620 224 L740 144 L180 144 Z" fill="#DCE7EE" opacity=".55"/><path d="M60 224 L620 224 L620 238 L60 238 Z" fill="#C6D3DC" opacity=".8"/>
+                  <g stroke="#C9A47E" stroke-width="2"><line x1="300" y1="170" x2="300" y2="70"/><line x1="420" y1="215" x2="420" y2="110"/><line x1="560" y1="272" x2="560" y2="150"/><line x1="360" y1="380" x2="360" y2="470"/></g>
+                  <text x="300" y="60" text-anchor="middle">Clear topcoat</text>
+                  <text x="420" y="100" text-anchor="middle">Color flake</text>
+                  <text x="560" y="140" text-anchor="middle">Base coat</text>
+                  <text x="360" y="492" text-anchor="middle">Your concrete slab</text>
+                </g>
+              </svg>
+            </figure>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="colors" class="flake" aria-labelledby="colors-title">
+    <div class="wrap flake-grid">
+      <canvas id="flake-canvas" width="960" height="720" role="img" aria-label="Preview of a flake epoxy floor in the selected color blend"></canvas>
+      <div>
+        <p class="eyebrow">Flake colors</p>
+        <h2 id="colors-title">Preview flake color blends</h2>
+        <p class="lede">Tap a blend to see how the flakes read across a floor. We bring real chip samples to your free estimate.</p>
+        <div class="swatches" role="group" aria-label="Flake blends">
+          <button class="swatch" aria-pressed="true" data-blend="granite"><i></i>Granite grey</button>
+          <button class="swatch" aria-pressed="false" data-blend="canyon"><i></i>Canyon tan</button>
+          <button class="swatch" aria-pressed="false" data-blend="midnight"><i></i>Midnight black</button>
+          <button class="swatch" aria-pressed="false" data-blend="timp"><i></i>Timp blue-grey</button>
+        </div>
+        <p class="flake-note">Preview only. Screen colors differ from real chips.</p>
+      </div>
+    </div>
+  </section>
+
   <section id="commercial" class="commercial" aria-labelledby="commercial-title">
     <div class="wrap commercial-grid">
       <div>
         <p class="eyebrow">Commercial</p>
-        <h2 id="commercial-title">Commercial floor coatings</h2>
-        <p class="lede">The same flake epoxy and Swisstrax systems, sized for businesses. We walk the space, then give you a written bid.</p>
+        <h2 id="commercial-title">Commercial flooring</h2>
+        <p class="lede">Swisstrax tiles and flake epoxy, sized for businesses. We walk the space, then give you a written bid.</p>
         <ul class="spaces">
           <li>Shops and service bays</li>
           <li>Warehouses and storage</li>
@@ -521,24 +531,6 @@
     </div>
   </section>
 
-  <section id="colors" class="flake" aria-labelledby="colors-title">
-    <div class="wrap flake-grid">
-      <canvas id="flake-canvas" width="960" height="720" role="img" aria-label="Preview of a flake epoxy floor in the selected color blend"></canvas>
-      <div>
-        <p class="eyebrow">Flake colors</p>
-        <h2 id="colors-title">Preview flake color blends</h2>
-        <p class="lede">Tap a blend to see how the flakes read across a floor. We bring real chip samples to your free estimate.</p>
-        <div class="swatches" role="group" aria-label="Flake blends">
-          <button class="swatch" aria-pressed="true" data-blend="granite"><i></i>Granite grey</button>
-          <button class="swatch" aria-pressed="false" data-blend="canyon"><i></i>Canyon tan</button>
-          <button class="swatch" aria-pressed="false" data-blend="midnight"><i></i>Midnight black</button>
-          <button class="swatch" aria-pressed="false" data-blend="timp"><i></i>Timp blue-grey</button>
-        </div>
-        <p class="flake-note">Preview only. Screen colors differ from real chips.</p>
-      </div>
-    </div>
-  </section>
-
   <section id="process" aria-labelledby="process-title">
     <div class="wrap">
       <div class="sec-head">
@@ -551,7 +543,7 @@
       <ol class="steps" style="list-style:none">
         <li class="step"><h3>Call or email</h3><p>Reach us Monday through Saturday, 8am to 6pm, and pick a time that works.</p></li>
         <li class="step"><h3>Free estimate</h3><p>We measure the space, check the concrete and give you a written price.</p></li>
-        <li class="step"><h3>Pick your floor</h3><p>Choose flake epoxy or Swisstrax tiles, then your colors from real samples.</p></li>
+        <li class="step"><h3>Pick your floor</h3><p>Choose Swisstrax tiles or flake epoxy, then your colors from real samples.</p></li>
         <li class="step"><h3>Installation day</h3><p>We prep the concrete and coat it, or lay out and lock in your tiles.</p></li>
       </ol>
     </div>
@@ -588,8 +580,8 @@
           <p>Yes. We coat shops, warehouses, showrooms, offices and other commercial spaces, and give you a written bid after walking the space.</p>
         </details>
         <details>
-          <summary>Flake epoxy or Swisstrax tiles?</summary>
-          <p>Flake epoxy is a coating bonded to the slab, giving a seamless floor. Swisstrax tiles interlock on top of the slab and can be lifted later (more in the Swisstrax section above). We'll show you both at your estimate.</p>
+          <summary>Swisstrax tiles or flake epoxy?</summary>
+          <p>Flake epoxy is a coating bonded to the slab, giving a seamless floor. Swisstrax tiles interlock on top of the slab and can be lifted later (more in the Swisstrax section near the top). We'll show you both at your estimate.</p>
         </details>
         <details>
           <summary>Which cities do you serve?</summary>
@@ -631,7 +623,7 @@
     <div class="foot-grid">
       <div>
         <img class="foot-logo" src="logo-light.png" alt="Wasatch Surface Solutions" width="640" height="406">
-        <p style="margin-top:12px;max-width:32ch">Flake epoxy and Swisstrax floors for garages and businesses from Lehi to Nephi.</p>
+        <p style="margin-top:12px;max-width:32ch">Swisstrax and flake epoxy floors for garages and businesses from Lehi to Nephi.</p>
       </div>
       <div>
         <h3>Contact</h3>
