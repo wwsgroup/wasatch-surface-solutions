@@ -141,14 +141,18 @@
 
   /* Epoxy */
   .epoxy{background:var(--surface);border-top:1px solid var(--line)}
-  .epoxy-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:start}
+  .epoxy-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.75fr);gap:56px;align-items:start}
+  .epoxy-main .epoxy-body{margin-top:28px}
+  .epoxy-main .layers{max-width:560px}
+  .epoxy-video{position:sticky;top:96px}
+  .epoxy-video video{width:100%;aspect-ratio:9/16;max-height:calc(100svh - 200px);object-fit:cover;border-radius:var(--radius);background:#2A2C2F;display:block}
   .epoxy-ba{aspect-ratio:4/3;border-radius:var(--radius);overflow:hidden}
   .epoxy-body{padding:0}
   .epoxy-body > p{color:var(--muted)}
   .epoxy-body ul{list-style:none;margin-top:20px;display:grid;gap:8px}
   .epoxy-body li{display:flex;gap:10px;font-size:16px}
   .epoxy-body li::before{content:"";flex:none;width:8px;height:8px;margin-top:10px;background:var(--accent)}
-  @media (max-width:860px){.epoxy-grid{grid-template-columns:minmax(0,1fr);gap:32px}}
+  @media (max-width:860px){.epoxy-grid{grid-template-columns:minmax(0,1fr);gap:32px}.epoxy-video{position:static;max-width:420px}.epoxy-video video{max-height:70svh}}
 
   /* Commercial */
   .commercial{background:var(--surface);border-top:1px solid var(--line)}
@@ -423,6 +427,7 @@
         <p class="lede">Want a seamless floor bonded right to the slab instead of tiles? We install flake epoxy too, steps and baseboards included.</p>
       </div>
       <div class="epoxy-grid">
+        <div class="epoxy-main">
           <div class="option-media ba epoxy-ba">
             <div class="ba-half"><img src="epoxy-before.jpg" alt="Before: stained, bare concrete garage floor and steps" width="720" height="1277" loading="lazy"><span class="ba-tag">Before</span></div>
             <div class="ba-half"><img src="epoxy-after.jpg" alt="After: the same garage with a grey flake epoxy floor and coated steps" width="720" height="1277" loading="lazy"><span class="ba-tag ba-after">After</span></div>
@@ -452,6 +457,12 @@
               </svg>
             </figure>
           </div>
+        </div>
+        <div class="epoxy-video">
+          <video autoplay muted loop playsinline preload="metadata" poster="hero-poster.jpg" aria-label="Walkthrough of a finished grey flake epoxy garage floor with coated steps and baseboard">
+            <source src="hero-floor.mp4" type="video/mp4">
+          </video>
+        </div>
       </div>
     </div>
   </section>
