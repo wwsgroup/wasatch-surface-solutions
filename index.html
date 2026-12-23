@@ -207,6 +207,19 @@
   @media (hover:hover){.closing-quote:hover{background:#fff;color:var(--ink)}}
   @media (max-width:860px){.quote-grid{grid-template-columns:minmax(0,1fr);gap:32px}}
   @media (max-width:600px){.quote-form{grid-template-columns:minmax(0,1fr);padding:22px}.quote-submit .btn,.closing-quote{width:100%}}
+  .quote-pop{margin:auto;inset:0;border:0;padding:0;width:min(560px,calc(100vw - 32px));max-height:calc(100svh - 32px);border-radius:var(--radius);background:#fff;color:var(--ink);box-shadow:0 24px 60px rgba(26,26,26,.28);overflow:auto}
+  .quote-pop::backdrop{background:rgba(26,26,26,.55)}
+  .quote-pop[open]{animation:qpIn .32s var(--ease)}
+  @keyframes qpIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .qp-img{display:block;width:100%;height:200px;object-fit:cover}
+  .qp-body{padding:26px 30px 24px}
+  .qp-body h2{font-size:clamp(24px,3vw,30px);margin:6px 0 10px}
+  .qp-body p:not(.eyebrow){color:var(--muted)}
+  .qp-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .qp-later{margin-top:14px;background:none;border:0;padding:10px 0;min-height:44px;font:inherit;font-size:15px;color:var(--muted);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+  .qp-close{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(26,26,26,.6);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+  @media (hover:hover){.qp-close:hover{background:var(--ink)}.qp-later:hover{color:var(--ink)}}
+  @media (max-width:600px){.qp-img{height:150px}.qp-body{padding:22px 20px 18px}.qp-actions .btn{width:100%}}
   .about-cta{margin-top:30px}
   .founders{list-style:none;display:grid;gap:16px}
   .founders li{display:flex;align-items:center;gap:20px;padding:22px 24px;background:var(--ground);border:1px solid var(--line);border-radius:var(--radius)}
@@ -323,7 +336,9 @@
   .callbar-info{display:flex;flex-direction:column;line-height:1.3}
   .callbar-info strong{font-family:var(--display);font-size:18px}
   .callbar-info span{font-size:14px;color:#B8B0A6}
-  .callbar-actions{display:flex;gap:10px;align-items:center}
+  .callbar-actions{display:flex;gap:10px;align-items:center;margin-right:max(0px, calc(178px - max(0px, (100vw - var(--wrap))/2)))}
+  .cb-short{display:none}
+  @media (max-width:900px){.callbar-info{display:none}.callbar .wrap{justify-content:flex-start}.callbar-actions{margin-left:auto}}
   .callbar .btn-primary{min-height:54px;font-size:19px;padding:0 28px}
   .callbar .btn-ghost{min-height:54px;width:54px;padding:0;border:2px solid #4A443E;background:transparent;color:#fff}
   @media (hover:hover){.callbar .btn-ghost:hover{border-color:#fff}}
@@ -376,9 +391,12 @@
     .option-body{padding:24px 22px 28px}
     .foot-grid{grid-template-columns:1fr}
     .callbar-info{display:none}
-    .callbar-actions{width:100%}
+    .callbar-actions{width:calc(100% - 190px);margin:0}
+    .callbar .btn-ghost{display:none}
     .callbar .btn-primary{flex:1;font-size:18px;padding:0 14px}
+    .cb-long{display:none}.cb-short{display:inline}
   }
+  @media (max-width:380px){.callbar .btn-primary{padding:0 8px;font-size:17px;white-space:nowrap}.callbar .btn-primary svg{display:none}}
   @media (prefers-reduced-motion:reduce){
     *,*::before,*::after{animation:none!important;transition:none!important}
     html{scroll-behavior:auto}
@@ -807,6 +825,22 @@
   </div>
 </footer>
 
+
+<dialog class="quote-pop" id="quote-pop" aria-labelledby="qp-title">
+  <button class="qp-close" type="button" aria-label="Close">&times;</button>
+  <img class="qp-img" src="job-checker.jpg" alt="" width="560" height="300">
+  <div class="qp-body">
+    <p class="eyebrow">Free estimates</p>
+    <h2 id="qp-title">Want a free quote on your floor?</h2>
+    <p>Tell us about your garage or shop and we'll call you back with a price. No cost and no pressure.</p>
+    <div class="qp-actions">
+      <a class="btn btn-primary" href="#quote" data-qp="quote">Get my free quote</a>
+      <a class="btn btn-secondary" href="tel:+13853754896" data-qp="call">Call 385-375-4896</a>
+    </div>
+    <button class="qp-later" type="button">No thanks</button>
+  </div>
+</dialog>
+
 <div class="callbar" role="region" aria-label="Call Wasatch Surface Solutions">
   <div class="wrap">
     <div class="callbar-info">
@@ -819,7 +853,7 @@
       </a>
       <a class="btn btn-primary" href="tel:+13853754896">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-        Call 385-375-4896
+        <span class="cb-long">Call 385-375-4896</span><span class="cb-short">Call now</span>
       </a>
     </div>
   </div>
@@ -923,6 +957,33 @@
       .catch(function(){st.className='quote-status bad';st.innerHTML='That didn\'t go through. Please call <a href="tel:+13853754896">385-375-4896</a>.';})
       .finally(function(){btn.disabled=false;});
   });
+})();
+
+(function(){
+  var d=document.getElementById('quote-pop'); if(!d||typeof d.showModal!=='function') return;
+  var DELAY=30000, KEY='wss_quote_pop';
+  function seen(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+  function mark(v){try{localStorage.setItem(KEY,v)}catch(e){}}
+  if(seen()||/[?&]quote=sent/.test(location.search)) return;
+  var stop=false, q=document.getElementById('quote');
+  // don't interrupt people who are already reaching out
+  document.addEventListener('click',function(e){var a=e.target.closest('a[href^="tel:"],a[href^="mailto:"],a[href="#quote"]');if(a&&!d.contains(a)){stop=true;mark('acted');}});
+  var f=document.querySelector('.quote-form'); if(f) f.addEventListener('input',function(){stop=true;mark('acted');},{once:true});
+  setTimeout(function(){
+    if(stop||document.hidden||document.querySelector('dialog[open]')) return;
+    if(q){var r=q.getBoundingClientRect(); if(r.top<innerHeight&&r.bottom>0) return;}
+    var mm=document.getElementById('mobile-menu'); if(mm&&getComputedStyle(mm).display!=='none') return;
+    d.showModal(); mark('shown');
+    if(window.gtag) gtag('event','quote_popup_shown');
+  },DELAY);
+  function close(){d.close();}
+  d.querySelector('.qp-close').addEventListener('click',close);
+  d.querySelector('.qp-later').addEventListener('click',close);
+  d.addEventListener('click',function(e){if(e.target===d)close();});
+  d.querySelectorAll('[data-qp]').forEach(function(a){a.addEventListener('click',function(){
+    if(window.gtag) gtag('event','quote_popup_click',{choice:a.dataset.qp});
+    close(); if(a.dataset.qp==='quote'){setTimeout(function(){var n=document.getElementById('q-name');if(n)n.focus({preventScroll:true});},600);}
+  });});
 })();
 </script>
 </body>
